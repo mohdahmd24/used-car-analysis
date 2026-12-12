@@ -10,9 +10,9 @@ SELECT COUNT(*) AS total_cars
 FROM used_car_listings;
 
 -- Q2. How many unique manufacturers are present?
-SELECT DISTINCT company
-FROM used_car_listings
-ORDER BY company;
+
+SELECT COUNT(DISTINCT company) AS unique_manufacturers
+FROM used_car_listings;
 
 -- Q3. What are the minimum, maximum and average car prices?
 SELECT
